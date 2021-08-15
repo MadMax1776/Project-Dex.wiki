@@ -71,6 +71,7 @@ cd Project-Dex/
 
 4. Install [docker](https://docs.docker.com/engine/install/ubuntu/) and [nvm](https://github.com/nvm-sh/nvm) 
 ```shell
-./scripts/ubuntu-docker_install.sh  \ # Installs docker
-./scripts/ubuntu-nvm_install.sh.      # Install nvm
+chmod u+x scripts/ubuntu-*       
+./scripts/ubuntu-docker_install.sh  \ 
+  ./scripts/ubuntu-nvm_install.sh
 ```
