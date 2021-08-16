@@ -26,7 +26,7 @@ PING ubuntu (192.168.50.178): 56 data bytes
 ```
 ssh ubuntu@192.168.50.178  
 ```
-**Results**
+**Example output:**
 ```console
 $ ssh ubuntu@192.168.50.178
  ubuntu@192.168.50.178's password: 
