@@ -77,3 +77,10 @@ chmod u+x scripts/ubuntu-*
 ./scripts/ubuntu-docker_install.sh
 ./scripts/ubuntu-nvm_install.sh
 ```
+
+5. Install a firewall if not all ready
+```shell
+apt install -y ufw
+ufw default deny incoming
+ufw default allow outgoing
+```
