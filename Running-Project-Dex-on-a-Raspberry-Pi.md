@@ -78,9 +78,14 @@ chmod u+x scripts/ubuntu-*
 ./scripts/ubuntu-nvm_install.sh
 ```
 
-5. Install a firewall if not all ready
+5. Install a firewall
 ```shell
 apt install -y ufw
 ufw default deny incoming
 ufw default allow outgoing
+```
+
+6. Configure firewall
+```shell
+//TBA
 ```
