@@ -24,8 +24,9 @@ PING ubuntu (192.168.50.178): 56 data bytes
 ```
 2. SSH into your Raspberry Pi using the address found from our `ping` command
 ```
-ssh ubuntu@192.168.50.178  
+ssh ubuntu@192.168.50.178 
 ```
+_**default password:** ubuntu_ 
 **Example output:**
 ```console
 $ ssh ubuntu@192.168.50.178
